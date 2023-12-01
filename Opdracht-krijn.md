@@ -1,3 +1,5 @@
+# Opdracht voor 1.5.3
+
 ### Ik koos de leerlingen:
 
 **- Kaan**
@@ -8,9 +10,7 @@
 
 ### Wat ik heb geleerd van Kaan:
 
-Ik zie dat Kaan vaak per component een css bestand aanmaakt en dat importeert in de style.css,
-
-ook zie ik dat hij in style.css de constante waardes (bijvoorbeeld margin:0 bij <body>) erin heeft staan.
+Ik zie dat Kaan vaak per component een css bestand aanmaakt en dat importeert in de style.css, ook zie ik dat hij in style.css de constante waardes (bijvoorbeeld margin:0 bij `body`) erin heeft staan.
 
 [De styles folder van Corporate Identity](https://github.com/KaanKalmi/look-and-feel-corporate-identity/tree/main/styles)
 
